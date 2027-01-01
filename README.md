@@ -1,263 +1,103 @@
-<!-- Profile README for naveen-77-dev. Paste as README.md in the repo naveen-77-dev/naveen-77-dev (no code fences, no indentation). -->
+<p align="center">
+<a href="https://naveen-77-dev.github.io/My-Portfolio/">
+  <img src="assets/banner.svg" width="100%" alt="Naveen Mangali. AI and software projects you can run in your browser.">
+</a>
+</p>
 
-<div align="center">
+<p align="center">
+<a href="https://naveen-77-dev.github.io/My-Portfolio/"><img src="assets/button-portfolio.svg" height="40" alt="Open my portfolio"></a>
+<a href="https://naveen-77-dev.github.io/My-Portfolio/documents/Naveen-Mangali-Resume.pdf"><img src="assets/button-resume.svg" height="40" alt="Download resume"></a>
+<a href="https://www.linkedin.com/in/naveen-mangali-a14684295/"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:mangalinaveen25102004@gmail.com"><img src="assets/button-email.svg" height="40" alt="Email me"></a>
+</p>
 
-<h1 align="center"><b></b>Naveen Mangali</b></h1>
+Hi, I'm Naveen. I'm a final-year B.Tech student in AI and machine learning at MRCET, Hyderabad (CGPA 9.11/10, graduating in 2027). I build AI tools, full-stack web apps and real-time games.
 
-<p align="center"><b>AI &amp; Machine Learning &nbsp;·&nbsp; Generative AI &nbsp;·&nbsp; LLM Applications</b></p>
+**I'm looking for an internship or entry-level role in AI/ML or software engineering.**
 
-<p align="center"><i>Building intelligent software people can use, and turning ideas into working products.</i></p>
-
-<p align="center">💜 &nbsp;✦&nbsp; 🔮 &nbsp;✦&nbsp; 🌸</p>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/naveen-mangali-a14684295/"><img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:mangalinaveen25102004@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://paperiq77.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-PaperIQ-ec4899?style=for-the-badge&logo=streamlit&logoColor=white" alt="PaperIQ live demo"/></a>
-
-</div>
-
-<br/>
-
-## 👋 About
-
-I'm a B.Tech student specializing in **Artificial Intelligence and Machine Learning**. I enjoy building practical software, exploring intelligent systems, and turning ideas into working products.
-
-My interests: **machine learning · generative AI · LLM-powered applications · intelligent agents · software development · useful user experiences**.
-
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech, Computer Science & Engineering (AI & ML), MRCET |
-| 📈 **CGPA** | 9.11 / 10 |
-| 🗓️ **Graduation** | 2027 |
-| 📍 **Location** | Andhra Pradesh, India |
-
-<br/>
-
-## 🚀 Featured Project
+## Projects
 
 <table>
 <tr>
-<td>
-
-<h3>PaperIQ — AI-Powered Research Insight Analyzer</h3>
-
-<b>Status:</b> 🟢 Live &nbsp;·&nbsp; <b>Built during</b> Infosys Springboard Virtual Internship 6.0
-
-PaperIQ helps users understand and analyze academic research papers, making research exploration faster and more efficient.
-
-<ul>
-<li>Upload a research paper and extract its text</li>
-<li>Generate concise summaries</li>
-<li>Identify key keywords and research concepts</li>
-<li>Analyze methodology and paper structure</li>
-</ul>
-
-<b>Stack:</b> Python · Streamlit · AI / NLP
-
-<a href="https://paperiq77.streamlit.app/"><img src="https://img.shields.io/badge/Launch-PaperIQ_Live_App-ec4899?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch PaperIQ"/></a>
-
+<td width="50%" valign="top">
+<a href="https://naveen-77-dev.github.io/My-Portfolio/#placenode"><img src="assets/project-placenode.webp" width="100%" alt="The PlaceNode logo drawn in blue and teal dots"></a>
+<h3>PlaceNode</h3>
+<p>A placement-prep platform with runnable lessons, exams and certificates. It's my major project, built with Mantri Pradeep Kumar. I built the Docker code runner, the sign-in and the certificates.</p>
+<p><i>React, TypeScript, FastAPI, PostgreSQL, Docker</i></p>
+<p><a href="https://naveen-77-dev.github.io/My-Portfolio/#placenode"><b>Try the demo</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://naveen-77-dev.github.io/GameScore/"><img src="assets/project-gamescore.webp" width="100%" alt="A fanned hand of five playing cards"></a>
+<h3>GameScore</h3>
+<p>Online Rummy and Call Break with friends or computer players. A Node.js server checks every move and keeps each hand private.</p>
+<p><i>React, Node.js, Socket.IO, Firebase</i></p>
+<p><a href="https://naveen-77-dev.github.io/GameScore/"><b>Play it</b></a> | <a href="https://github.com/Naveen-77-Dev/GameScore">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://paperiq77.streamlit.app/"><img src="assets/project-paperiq.webp" width="100%" alt="A page of text with highlighted words"></a>
+<h3>PaperIQ</h3>
+<p>Upload a research paper and get section summaries, writing scores and answers across several papers. Built during my Infosys Springboard internship.</p>
+<p><i>Python, Streamlit, scikit-learn, spaCy</i></p>
+<p><a href="https://paperiq77.streamlit.app/"><b>Open the app</b></a> | <a href="https://naveen-77-dev.github.io/My-Portfolio/#paper">Quick demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://naveen-77-dev.github.io/My-Portfolio/#scheduler"><img src="assets/project-scheduler.webp" width="100%" alt="Coloured blocks on a CPU schedule"></a>
+<h3>OS Algorithm Animator</h3>
+<p>Animates 13 CPU scheduling, disk scheduling and page replacement algorithms, one step at a time.</p>
+<p><i>JavaScript, Flask, MySQL</i></p>
+<p><a href="https://naveen-77-dev.github.io/My-Portfolio/#scheduler"><b>Try the demo</b></a> | <a href="https://github.com/Naveen-77-Dev/Web-Based-OS-Algorithm-Animator">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://naveen-77-dev.github.io/My-Portfolio/#molecules"><img src="assets/project-molecules.webp" width="100%" alt="A model of the caffeine molecule"></a>
+<h3>Drug Similarity Predictor</h3>
+<p>Finds structurally similar drugs using Morgan fingerprints, K-Nearest Neighbors and Tanimoto similarity.</p>
+<p><i>Python, RDKit, scikit-learn</i></p>
+<p><a href="https://naveen-77-dev.github.io/My-Portfolio/#molecules"><b>Try the demo</b></a> | <a href="https://github.com/Naveen-77-Dev/AI-Powered-Drug-Similarity-Predictor">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Naveen-77-Dev/RakshaAI"><img src="assets/project-rakshaai.webp" width="100%" alt="A blue shield with a yellow tick"></a>
+<h3>RakshaAI</h3>
+<p>An Android app that checks messages, links, QR codes and UPI payments for signs of fraud, in English, Hindi, Telugu and Kannada.</p>
+<p><i>Kotlin, Android</i></p>
+<p><a href="https://github.com/Naveen-77-Dev/RakshaAI">Code</a></p>
 </td>
 </tr>
 </table>
 
-<br/>
+**Also built:** SwiftVisa, a visa eligibility agent using Llama 3.1 and FAISS, and [HandsMen Threads](https://github.com/Naveen-77-Dev/HandsMen-Thread-Project), a Salesforce CRM for a menswear brand.<br>
+**Planning next:** 365Rise, a habit tracker that turns daily progress into a game.
 
-## 🧩 More Projects
+## Skills
 
-### 🌱 365Rise — Gamified Habit-Building Experience
-*365 days of rising, one habit at a time.*
+<p>
+<img src="assets/skills.svg" width="480" alt="Python, Java, JavaScript, TypeScript, C, Kotlin, React, Next.js, Node.js, FastAPI, Flask, scikit-learn, PostgreSQL, MySQL, MongoDB, Firebase, Docker, Git, GitHub Actions and Vite">
+</p>
 
-**Status:** 💡 Concept in planning. The features below are **planned, not yet implemented.**
+**AI and ML:** scikit-learn, spaCy, Hugging Face Transformers, FAISS, RDKit, MediaPipe<br>
+**Foundations:** data structures and algorithms, OOP, DBMS, operating systems<br>
+**Also:** SQL, Salesforce (Apex, Flows, Lightning), Streamlit
 
-Most habit trackers fail because consistency isn't a memory problem, it's a **motivation** problem. You tick a box, close the app, and nothing changes. 365Rise is built around one idea: **make progress visible**, so showing up feels like it's adding up to something.
+## Experience
 
-| Planned feature | Idea |
-|---|---|
-| ⚡ XP & levels | Completing habits earns XP and raises your level |
-| 🔥 Streaks | Watch your streak grow day after day |
-| 🪙 Coins | Earned by completing *all* habits for the day |
-| 🛒 Reward shop | XP boosts, streak shields, and themes |
-| 🎮 Mini-games | Quick breaks so the routine never feels stale |
-| 📅 Progress calendar | A full picture of how far you've come |
+- **Application Development Intern**, Infosys Springboard Virtual Internship 6.0 (Feb to Apr 2026). Built PaperIQ.
+- **Salesforce Developer (Virtual)**, Agentblazer Champion Program, SmartBridge (May to Jul 2025). Automated CRM workflows with Apex, Flows and Lightning Components.
 
-<br/>
+<details>
+<summary><b>Certificates</b></summary>
 
-### ✈️ SwiftVisa — AI Visa Eligibility Screening Agent
-An AI-assisted application for screening visa eligibility.
+- Machine Learning with ChatGPT: Image Classification, Coursera
+- Google Data Analytics: Foundations, Coursera
+- Problem Solving Using Python, CodeTantra
+- Responsive Web Design, freeCodeCamp
+- Learn Java and Learn C, CodeChef
+- Cambridge English Empower C1
 
-- Interactive eligibility screening
-- Retrieval-assisted answers using a FAISS vector index
-- LLM-powered responses
+</details>
 
-**Stack:** Python · Streamlit · FAISS · Groq API · Llama 3.1
+## My year in commits
 
-> Informational screening only. It is not legal or immigration advice.
-
-<br/>
-
-### 🧪 AI-Powered Drug Similarity Predictor
-Explores molecular similarity through chemical representations and fingerprints.
-
-- Processes supported SMILES strings or chemical formula inputs
-- Generates molecular fingerprints with RDKit
-- Calculates Tanimoto similarity
-- Explores KNN-based prediction and visualization
-
-**Stack:** Python · RDKit · KNN · Matplotlib · Plotly
-
-> Computational similarity does not establish clinical equivalence or medical suitability.
-
-<br/>
-
-### 🖥️ OS Algorithm Animator
-A web application for visualizing core operating-system algorithms, with a Flask backend and MySQL integration.
-
-| Category | Algorithms |
-|---|---|
-| CPU scheduling | FCFS, SJF, Round Robin, Priority |
-| Disk scheduling | SSTF, SCAN, LOOK, C-SCAN |
-| Page replacement | FIFO, LRU |
-
-**Stack:** HTML · CSS · JavaScript · Python · Flask · MySQL
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<table>
-<tr>
-<td width="160"><b>Programming</b></td>
-<td>
-<img src="https://img.shields.io/badge/Python-6366f1?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-6366f1?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/C-6366f1?style=flat-square&logo=c&logoColor=white" alt="C"/>
-<img src="https://img.shields.io/badge/JavaScript-6366f1?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Lua-6366f1?style=flat-square&logo=lua&logoColor=white" alt="Lua"/>
-<img src="https://img.shields.io/badge/SQL-6366f1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
-</td>
-</tr>
-<tr>
-<td><b>AI / ML</b></td>
-<td>
-<img src="https://img.shields.io/badge/Machine_Learning-8b5cf6?style=flat-square" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/KNN-8b5cf6?style=flat-square" alt="KNN"/>
-<img src="https://img.shields.io/badge/Generative_AI-8b5cf6?style=flat-square" alt="Generative AI"/>
-<img src="https://img.shields.io/badge/LLM_Integration-8b5cf6?style=flat-square" alt="LLM Integration"/>
-<img src="https://img.shields.io/badge/RDKit-8b5cf6?style=flat-square" alt="RDKit"/>
-</td>
-</tr>
-<tr>
-<td><b>Web</b></td>
-<td>
-<img src="https://img.shields.io/badge/HTML-a855f7?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
-<img src="https://img.shields.io/badge/CSS-a855f7?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
-<img src="https://img.shields.io/badge/JavaScript-a855f7?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-a855f7?style=flat-square&logo=react&logoColor=white" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-a855f7?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Node.js-a855f7?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</td>
-</tr>
-<tr>
-<td><b>Backend &amp; Data</b></td>
-<td>
-<img src="https://img.shields.io/badge/Flask-d946ef?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
-<img src="https://img.shields.io/badge/Streamlit-d946ef?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/MySQL-d946ef?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/MongoDB-d946ef?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/FAISS-d946ef?style=flat-square" alt="FAISS"/>
-</td>
-</tr>
-<tr>
-<td><b>Visualization</b></td>
-<td>
-<img src="https://img.shields.io/badge/Matplotlib-ec4899?style=flat-square" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Plotly-ec4899?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
-</td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-f43f5e?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-f43f5e?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS_Code-f43f5e?style=flat-square" alt="VS Code"/>
-<img src="https://img.shields.io/badge/Salesforce-f43f5e?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce"/>
-<img src="https://img.shields.io/badge/Blender-f43f5e?style=flat-square&logo=blender&logoColor=white" alt="Blender"/>
-</td>
-</tr>
-<tr>
-<td><b>Core CS</b></td>
-<td>
-<img src="https://img.shields.io/badge/Data_Structures_&_Algorithms-f97316?style=flat-square" alt="Data Structures and Algorithms"/>
-<img src="https://img.shields.io/badge/OOP-f97316?style=flat-square" alt="OOP"/>
-<img src="https://img.shields.io/badge/DBMS-f97316?style=flat-square" alt="DBMS"/>
-<img src="https://img.shields.io/badge/Operating_Systems-f97316?style=flat-square" alt="Operating Systems"/>
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 💼 Experience
-
-| Period | Role | Details |
-|---|---|---|
-| **Feb 2026 – Apr 2026** | **Infosys Springboard Virtual Internship 6.0** | Worked on PaperIQ, an AI-powered research insight analyzer. Explored document processing and AI-assisted research workflows. |
-| **May 2025 – Jul 2025** | **Salesforce Developer, Agentblazer Champion Program** | Developed Salesforce platform knowledge. Explored developer workflows and platform capabilities. |
-
-<br/>
-
-## 🏅 Certifications
-
-| Certification | Issuer |
-|---|---|
-| Machine Learning with ChatGPT | Coursera |
-| Google Data Analytics Foundations | Coursera |
-| Problem Solving Using Python | CodeTantra |
-| Responsive Web Design | freeCodeCamp |
-| Cambridge English Empower C1 | MRCET |
-| Learn Java | CodeChef |
-| Learn C | CodeChef |
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=naveen-77-dev&show_icons=true&theme=transparent&hide_border=true&title_color=8b5cf6&icon_color=ec4899&text_color=64748b" alt="GitHub stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveen-77-dev&layout=compact&theme=transparent&hide_border=true&title_color=8b5cf6&text_color=64748b" alt="Most used languages" height="170"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=naveen-77-dev&theme=transparent&hide_border=true&ring=8b5cf6&fire=ec4899&currStreakLabel=8b5cf6&currStreakNum=64748b&sideNums=64748b&sideLabels=64748b&dates=64748b" alt="GitHub streak"/>
-
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/naveen-77-dev/naveen-77-dev/output/github-snake.svg" alt="Contribution snake animation" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-Interested in AI/ML, LLM applications, or building something useful together?
-
-<a href="mailto:mangalinaveen25102004@gmail.com"><img src="https://img.shields.io/badge/Email-mangalinaveen25102004@gmail.com-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/naveen-mangali-a14684295/"><img src="https://img.shields.io/badge/LinkedIn-Naveen_Mangali-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<br/><br/>
-
-<sub>Thanks for stopping by ✦ Built with curiosity, one project at a time.</sub>
-
-</div>
+<img src="https://raw.githubusercontent.com/Naveen-77-Dev/naveen-77-Dev/output/github-snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
